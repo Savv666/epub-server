@@ -4,15 +4,15 @@
     "slug": "13-mink-street",
     "site": "WuxiaWorld",
     "cover": "covers/13-mink-street.webp",
-    "chapters": 381,
-    "source_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-380",
-    "next_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-382",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-381",
-    "last_chapter_number": 381,
+    "chapters": 382,
+    "source_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-382",
+    "next_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-383",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-382",
+    "last_chapter_number": 382,
     "status": "Complete or stopped at source",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-22T22:41:11.446945+00:00",
-    "last_updated": "2026-12-01T19:16:55.630655+00:00",
+    "last_updated": "2026-12-03T00:29:18.299226+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -717,13 +717,21 @@
         "url": "epubs/13-mink-street_ch380-381.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:16:55.630628+00:00"
+      },
+      {
+        "label": "Chapters 382-382",
+        "start": 382,
+        "end": 382,
+        "url": "epubs/13-mink-street_ch382-382.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:29:18.299194+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-381",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-382",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-382",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-383",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -1517,6 +1525,15 @@
         "used_until_chapter": 381,
         "status": "success",
         "updated_at": "2026-12-01T19:16:55.630660+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/13-mink-street/13ms-chapter-382",
+        "engine": "Auto",
+        "used_from_chapter": 382,
+        "used_until_chapter": 382,
+        "status": "success",
+        "updated_at": "2026-12-03T00:29:18.299231+00:00"
       }
     ]
   },
@@ -2638,15 +2655,15 @@
     "slug": "emperors-domination",
     "site": "NovelFull",
     "cover": "covers/emperors-domination.webp",
-    "chapters": 2127,
-    "source_url": "https://novelfull.com/emperors-domination/chapter-2118-the-difficult-situation.html",
-    "next_url": "https://novelfull.com/emperors-domination/chapter-2128-three-companions.html",
-    "last_chapter_url": "https://novelfull.com/emperors-domination/chapter-2127-the-egg.html",
-    "last_chapter_number": 2127,
+    "chapters": 2137,
+    "source_url": "https://novelfull.com/emperors-domination/chapter-2128-three-companions.html",
+    "next_url": "https://novelfull.com/emperors-domination/chapter-2138-queen-wang-han.html",
+    "last_chapter_url": "https://novelfull.com/emperors-domination/chapter-2137-insane-court.html",
+    "last_chapter_number": 2137,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T09:49:46.079805+00:00",
-    "last_updated": "2026-12-01T19:17:13.474203+00:00",
+    "last_updated": "2026-12-03T00:29:36.452349+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -4175,13 +4192,21 @@
         "url": "epubs/emperors-domination_ch2118-2127.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:17:13.474153+00:00"
+      },
+      {
+        "label": "Chapters 2128-2137",
+        "start": 2128,
+        "end": 2137,
+        "url": "epubs/emperors-domination_ch2128-2137.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:29:36.452301+00:00"
       }
     ],
-    "last_successful_source_url": "https://novelfull.com/emperors-domination/chapter-2127-the-egg.html",
+    "last_successful_source_url": "https://novelfull.com/emperors-domination/chapter-2137-insane-court.html",
     "last_successful_site": "NovelFull",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://novelfull.com/emperors-domination/chapter-2128-three-companions.html",
+    "preferred_source_url": "https://novelfull.com/emperors-domination/chapter-2138-queen-wang-han.html",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -5866,6 +5891,15 @@
         "used_until_chapter": 2127,
         "status": "success",
         "updated_at": "2026-12-01T19:17:13.474208+00:00"
+      },
+      {
+        "site": "NovelFull",
+        "url": "https://novelfull.com/emperors-domination/chapter-2128-three-companions.html",
+        "engine": "Auto",
+        "used_from_chapter": 2128,
+        "used_until_chapter": 2137,
+        "status": "success",
+        "updated_at": "2026-12-03T00:29:36.452355+00:00"
       }
     ]
   },
@@ -6103,15 +6137,15 @@
     "slug": "martial-god-asura",
     "site": "WuxiaWorld",
     "cover": "covers/martial-god-asura.webp",
-    "chapters": 880,
-    "source_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-871",
-    "next_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-881",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-880",
-    "last_chapter_number": 880,
+    "chapters": 890,
+    "source_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-881",
+    "next_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-891",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-890",
+    "last_chapter_number": 890,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T09:50:06.909158+00:00",
-    "last_updated": "2026-12-01T19:17:34.216096+00:00",
+    "last_updated": "2026-12-03T00:29:57.798994+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -6816,13 +6850,21 @@
         "url": "epubs/martial-god-asura_ch871-880.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:17:34.216057+00:00"
+      },
+      {
+        "label": "Chapters 881-890",
+        "start": 881,
+        "end": 890,
+        "url": "epubs/martial-god-asura_ch881-890.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:29:57.798958+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-880",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-890",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-881",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-891",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -7616,6 +7658,15 @@
         "used_until_chapter": 880,
         "status": "success",
         "updated_at": "2026-12-01T19:17:34.216101+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/martial-god-asura/mga-chapter-881",
+        "engine": "Auto",
+        "used_from_chapter": 881,
+        "used_until_chapter": 890,
+        "status": "success",
+        "updated_at": "2026-12-03T00:29:57.799000+00:00"
       }
     ]
   },
@@ -7624,15 +7675,15 @@
     "slug": "martial-peak",
     "site": "NovelFull",
     "cover": "covers/martial-peak.webp",
-    "chapters": 1880,
-    "source_url": "https://novelfull.com/martial-peak/chapter-1870-second-venerable.html",
-    "next_url": "https://novelfull.com/martial-peak/chapter-1880-escape-into-the-void.html",
-    "last_chapter_url": "https://novelfull.com/martial-peak/chapter-1879-give-you-one-last-chance.html",
-    "last_chapter_number": 1880,
+    "chapters": 1890,
+    "source_url": "https://novelfull.com/martial-peak/chapter-1880-escape-into-the-void.html",
+    "next_url": "https://novelfull.com/martial-peak/chapter-1890-bargaining.html",
+    "last_chapter_url": "https://novelfull.com/martial-peak/chapter-1889-cracked-monster-core.html",
+    "last_chapter_number": 1890,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-22T10:37:30.142078+00:00",
-    "last_updated": "2026-12-01T19:17:51.452413+00:00",
+    "last_updated": "2026-12-03T00:30:14.978670+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -9137,13 +9188,21 @@
         "url": "epubs/martial-peak_ch1871-1880.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:17:51.452380+00:00"
+      },
+      {
+        "label": "Chapters 1881-1890",
+        "start": 1881,
+        "end": 1890,
+        "url": "epubs/martial-peak_ch1881-1890.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:30:14.978624+00:00"
       }
     ],
-    "last_successful_source_url": "https://novelfull.com/martial-peak/chapter-1879-give-you-one-last-chance.html",
+    "last_successful_source_url": "https://novelfull.com/martial-peak/chapter-1889-cracked-monster-core.html",
     "last_successful_site": "NovelFull",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://novelfull.com/martial-peak/chapter-1880-escape-into-the-void.html",
+    "preferred_source_url": "https://novelfull.com/martial-peak/chapter-1890-bargaining.html",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -10828,6 +10887,15 @@
         "used_until_chapter": 1880,
         "status": "success",
         "updated_at": "2026-12-01T19:17:51.452417+00:00"
+      },
+      {
+        "site": "NovelFull",
+        "url": "https://novelfull.com/martial-peak/chapter-1880-escape-into-the-void.html",
+        "engine": "Auto",
+        "used_from_chapter": 1881,
+        "used_until_chapter": 1890,
+        "status": "success",
+        "updated_at": "2026-12-03T00:30:14.978676+00:00"
       }
     ]
   },
@@ -12560,15 +12628,15 @@
     "slug": "nine-star-hegemon-body-art",
     "site": "WuxiaWorld",
     "cover": "covers/nine-star-hegemon-body-art.webp",
-    "chapters": 936,
-    "source_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-916",
-    "next_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-926",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-925",
-    "last_chapter_number": 936,
+    "chapters": 946,
+    "source_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-926",
+    "next_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-936",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-935",
+    "last_chapter_number": 946,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-22T11:25:05.174796+00:00",
-    "last_updated": "2026-12-01T19:18:12.534416+00:00",
+    "last_updated": "2026-12-03T00:30:36.488165+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -13329,13 +13397,21 @@
         "url": "epubs/nine-star-hegemon-body-art_ch927-936.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:18:12.534385+00:00"
+      },
+      {
+        "label": "Chapters 937-946",
+        "start": 937,
+        "end": 946,
+        "url": "epubs/nine-star-hegemon-body-art_ch937-946.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:30:36.488132+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-925",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-935",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-926",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-936",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -14201,6 +14277,15 @@
         "used_until_chapter": 936,
         "status": "success",
         "updated_at": "2026-12-01T19:18:12.534421+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/nine-star-hegemon/nshba-chapter-926",
+        "engine": "Auto",
+        "used_from_chapter": 937,
+        "used_until_chapter": 946,
+        "status": "success",
+        "updated_at": "2026-12-03T00:30:36.488171+00:00"
       }
     ]
   },
@@ -18752,15 +18837,15 @@
     "slug": "star-gate",
     "site": "WuxiaWorld",
     "cover": "covers/star-gate.webp",
-    "chapters": 880,
-    "source_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-871",
-    "next_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-881",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-880",
-    "last_chapter_number": 880,
+    "chapters": 890,
+    "source_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-881",
+    "next_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-891",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-890",
+    "last_chapter_number": 890,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T10:12:22.406734+00:00",
-    "last_updated": "2026-12-01T19:18:33.321555+00:00",
+    "last_updated": "2026-12-03T00:30:57.903672+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -19465,13 +19550,21 @@
         "url": "epubs/star-gate_ch871-880.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:18:33.321530+00:00"
+      },
+      {
+        "label": "Chapters 881-890",
+        "start": 881,
+        "end": 890,
+        "url": "epubs/star-gate_ch881-890.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:30:57.903641+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-880",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-890",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-881",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-891",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -20265,6 +20358,15 @@
         "used_until_chapter": 880,
         "status": "success",
         "updated_at": "2026-12-01T19:18:33.321560+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/star-gate/sg-chapter-881",
+        "engine": "Auto",
+        "used_from_chapter": 881,
+        "used_until_chapter": 890,
+        "status": "success",
+        "updated_at": "2026-12-03T00:30:57.903678+00:00"
       }
     ]
   },
@@ -20273,15 +20375,15 @@
     "slug": "star-odyssey",
     "site": "WuxiaWorld",
     "cover": "covers/star-odyssey.webp",
-    "chapters": 879,
-    "source_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-870",
-    "next_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-880",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-879",
-    "last_chapter_number": 879,
+    "chapters": 889,
+    "source_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-880",
+    "next_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-890",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-889",
+    "last_chapter_number": 889,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T09:52:05.450395+00:00",
-    "last_updated": "2026-12-01T19:18:53.580314+00:00",
+    "last_updated": "2026-12-03T00:31:18.042518+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -20986,13 +21088,21 @@
         "url": "epubs/star-odyssey_ch870-879.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:18:53.580288+00:00"
+      },
+      {
+        "label": "Chapters 880-889",
+        "start": 880,
+        "end": 889,
+        "url": "epubs/star-odyssey_ch880-889.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:31:18.042485+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-879",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-889",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-880",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-890",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -21786,6 +21896,15 @@
         "used_until_chapter": 879,
         "status": "success",
         "updated_at": "2026-12-01T19:18:53.580318+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/star-odyssey/so-chapter-880",
+        "engine": "Auto",
+        "used_from_chapter": 880,
+        "used_until_chapter": 889,
+        "status": "success",
+        "updated_at": "2026-12-03T00:31:18.042524+00:00"
       }
     ]
   },
@@ -21794,17 +21913,17 @@
     "slug": "starting-as-a-son-in-law-to-establish-an-immortal-family",
     "site": "NovelFull",
     "cover": "covers/starting-as-a-son-in-law-to-establish-an-immortal-family.webp",
-    "chapters": 3404,
+    "chapters": 3414,
     "source_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2951-956-the-coldness-and-warmth-of-human-relations-treasure-of-legacy.html",
-    "last_chapter_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2959-958-when-one-succeeds-all-rise.html",
-    "last_chapter_number": 3404,
-    "status": "Complete or stopped at source",
+    "last_chapter_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2960-958-when-one-ascends-all-rise.html",
+    "last_chapter_number": 3414,
+    "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-27T09:08:45.410617+00:00",
-    "last_updated": "2026-12-01T19:19:07.886651+00:00",
-    "progress_state": "complete",
+    "last_updated": "2026-12-03T00:31:35.646007+00:00",
+    "progress_state": "available",
     "progress_reason": "",
-    "last_successful_source_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2959-958-when-one-succeeds-all-rise.html",
+    "last_successful_source_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2960-958-when-one-ascends-all-rise.html",
     "last_successful_site": "NovelFull",
     "source_history": [
       {
@@ -23505,6 +23624,15 @@
         "used_until_chapter": 3404,
         "status": "success",
         "updated_at": "2026-12-01T19:19:07.886655+00:00"
+      },
+      {
+        "site": "NovelFull",
+        "url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2951-956-the-coldness-and-warmth-of-human-relations-treasure-of-legacy.html",
+        "engine": "Auto",
+        "used_from_chapter": 3405,
+        "used_until_chapter": 3414,
+        "status": "success",
+        "updated_at": "2026-12-03T00:31:35.646013+00:00"
       }
     ],
     "downloads": [
@@ -25015,27 +25143,36 @@
         "url": "epubs/starting-as-a-son-in-law-to-establish-an-immortal-family_ch3396-3404.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:19:07.886586+00:00"
+      },
+      {
+        "label": "Chapters 3405-3414",
+        "start": 3405,
+        "end": 3414,
+        "url": "epubs/starting-as-a-son-in-law-to-establish-an-immortal-family_ch3405-3414.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:31:35.645950+00:00"
       }
     ],
     "cover_updated_at": "2026-05-27T09:11:10.385948+00:00",
-    "preferred_source_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2951-956-the-coldness-and-warmth-of-human-relations-treasure-of-legacy.html",
+    "preferred_source_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2961-958-one-person-ascends-all-rise.html",
     "preferred_engine": "Auto",
-    "last_epub_url": "epubs/starting-as-a-son-in-law-to-establish-an-immortal-family_ch1601-1710_combined.epub"
+    "last_epub_url": "epubs/starting-as-a-son-in-law-to-establish-an-immortal-family_ch1601-1710_combined.epub",
+    "next_url": "https://novelfull.com/starting-as-a-son-in-law-to-establish-an-immortal-family/chapter-2961-958-one-person-ascends-all-rise.html"
   },
   {
     "title": "The Mirror Legacy",
     "slug": "the-mirror-legacy",
     "site": "WuxiaWorld",
     "cover": "covers/the-mirror-legacy.webp",
-    "chapters": 872,
-    "source_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-863",
-    "next_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-873",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-872",
-    "last_chapter_number": 872,
+    "chapters": 882,
+    "source_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-873",
+    "next_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-883",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-882",
+    "last_chapter_number": 882,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T10:12:56.948917+00:00",
-    "last_updated": "2026-12-01T19:19:28.026630+00:00",
+    "last_updated": "2026-12-03T00:31:55.681158+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -25740,13 +25877,21 @@
         "url": "epubs/the-mirror-legacy_ch863-872.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:19:28.026598+00:00"
+      },
+      {
+        "label": "Chapters 873-882",
+        "start": 873,
+        "end": 882,
+        "url": "epubs/the-mirror-legacy_ch873-882.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:31:55.681128+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-872",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-882",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-873",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-883",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -26540,6 +26685,15 @@
         "used_until_chapter": 872,
         "status": "success",
         "updated_at": "2026-12-01T19:19:28.026634+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/the-mirror-legacy/tml-chapter-873",
+        "engine": "Auto",
+        "used_from_chapter": 873,
+        "used_until_chapter": 882,
+        "status": "success",
+        "updated_at": "2026-12-03T00:31:55.681163+00:00"
       }
     ]
   },
@@ -26548,15 +26702,15 @@
     "slug": "the-prodigies-war",
     "site": "WuxiaWorld",
     "cover": "covers/the-prodigies-war.webp",
-    "chapters": 872,
-    "source_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-863",
-    "next_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-873",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-872",
-    "last_chapter_number": 872,
+    "chapters": 882,
+    "source_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-873",
+    "next_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-883",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-882",
+    "last_chapter_number": 882,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T10:12:39.621918+00:00",
-    "last_updated": "2026-12-01T19:19:46.905907+00:00",
+    "last_updated": "2026-12-03T00:32:15.840641+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -27261,13 +27415,21 @@
         "url": "epubs/the-prodigies-war_ch863-872.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:19:46.905881+00:00"
+      },
+      {
+        "label": "Chapters 873-882",
+        "start": 873,
+        "end": 882,
+        "url": "epubs/the-prodigies-war_ch873-882.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:32:15.840610+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-872",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-882",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-873",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-883",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -28061,6 +28223,15 @@
         "used_until_chapter": 872,
         "status": "success",
         "updated_at": "2026-12-01T19:19:46.905911+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/the-prodigies-war/tpw-chapter-873",
+        "engine": "Auto",
+        "used_from_chapter": 873,
+        "used_until_chapter": 882,
+        "status": "success",
+        "updated_at": "2026-12-03T00:32:15.840646+00:00"
       }
     ]
   },
@@ -28069,15 +28240,15 @@
     "slug": "the-sorcerer-s-handbook",
     "site": "WuxiaWorld",
     "cover": "covers/the-sorcerer-s-handbook.webp",
-    "chapters": 593,
-    "source_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-592",
-    "next_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-594",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-593",
-    "last_chapter_number": 593,
+    "chapters": 597,
+    "source_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-594",
+    "next_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-598",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-597",
+    "last_chapter_number": 597,
     "status": "Complete or stopped at source",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-26T09:55:27.643985+00:00",
-    "last_updated": "2026-12-01T19:19:51.066192+00:00",
+    "last_updated": "2026-12-03T00:32:24.168203+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -28782,13 +28953,21 @@
         "url": "epubs/the-sorcerer-s-handbook_ch592-593.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:19:51.066159+00:00"
+      },
+      {
+        "label": "Chapters 594-597",
+        "start": 594,
+        "end": 597,
+        "url": "epubs/the-sorcerer-s-handbook_ch594-597.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:32:24.168172+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-593",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-597",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-594",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-598",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -29582,6 +29761,15 @@
         "used_until_chapter": 593,
         "status": "success",
         "updated_at": "2026-12-01T19:19:51.066196+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/the-sorcerers-handbook/tsh-chapter-594",
+        "engine": "Auto",
+        "used_from_chapter": 594,
+        "used_until_chapter": 597,
+        "status": "success",
+        "updated_at": "2026-12-03T00:32:24.168208+00:00"
       }
     ]
   },
@@ -29590,15 +29778,15 @@
     "slug": "tribulation-of-myriad-races",
     "site": "WuxiaWorld",
     "cover": "covers/tribulation-of-myriad-races.webp",
-    "chapters": 876,
-    "source_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-867",
-    "next_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-877",
-    "last_chapter_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-876",
-    "last_chapter_number": 876,
+    "chapters": 886,
+    "source_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-877",
+    "next_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-887",
+    "last_chapter_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-886",
+    "last_chapter_number": 886,
     "status": "Built",
     "last_mode": "Update All Existing Novels",
     "created_at": "2026-05-20T09:49:25.834258+00:00",
-    "last_updated": "2026-12-01T19:20:12.482929+00:00",
+    "last_updated": "2026-12-03T00:32:44.755966+00:00",
     "downloads": [
       {
         "label": "Chapters 1-10",
@@ -30303,13 +30491,21 @@
         "url": "epubs/tribulation-of-myriad-races_ch867-876.epub",
         "mode": "Update All Existing Novels",
         "created_at": "2026-12-01T19:20:12.482891+00:00"
+      },
+      {
+        "label": "Chapters 877-886",
+        "start": 877,
+        "end": 886,
+        "url": "epubs/tribulation-of-myriad-races_ch877-886.epub",
+        "mode": "Update All Existing Novels",
+        "created_at": "2026-12-03T00:32:44.755936+00:00"
       }
     ],
-    "last_successful_source_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-876",
+    "last_successful_source_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-886",
     "last_successful_site": "WuxiaWorld",
     "progress_state": "available",
     "progress_reason": "",
-    "preferred_source_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-877",
+    "preferred_source_url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-887",
     "preferred_engine": "Auto",
     "source_history": [
       {
@@ -31103,6 +31299,15 @@
         "used_until_chapter": 876,
         "status": "success",
         "updated_at": "2026-12-01T19:20:12.482949+00:00"
+      },
+      {
+        "site": "WuxiaWorld",
+        "url": "https://www.wuxiaworld.com/novel/tribulation-of-myriad-races/tmr-chapter-877",
+        "engine": "Auto",
+        "used_from_chapter": 877,
+        "used_until_chapter": 886,
+        "status": "success",
+        "updated_at": "2026-12-03T00:32:44.755971+00:00"
       }
     ]
   },
